@@ -1,0 +1,1 @@
+Set the password for root, change the password for pi.
